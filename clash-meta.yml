@@ -304,7 +304,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-reject-domain.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-reject-domain.mrs"
     path: ./ruleset/reject.mrs
     interval: 86400
 
@@ -312,7 +312,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-direct-domain.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-direct-domain.mrs"
     path: ./ruleset/direct.mrs
     interval: 86400
 
@@ -320,7 +320,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-private-domain.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-private-domain.mrs"
     path: ./ruleset/private.mrs
     interval: 86400
 
@@ -328,7 +328,7 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-lancidr-ip.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-lancidr-ip.mrs"
     path: ./ruleset/lancidr.mrs
     interval: 86400
     
@@ -336,7 +336,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-wechat-domain.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-wechat-domain.mrs"
     path: ./ruleset/wechat.mrs
     interval: 86400
     
@@ -344,7 +344,7 @@ rule-providers:
     type: http
     behavior: ipcidr
     format: mrs
-    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/main/rules/mrs/other-wechat-ip.mrs"
+    url: "https://proxy.111179.xyz/https://github.com/codetiger666/ClashRules/raw/refs/heads/mrs/rules/mrs/other-wechat-ip.mrs"
     path: ./ruleset/wechat-ip.mrs
     interval: 86400
 
