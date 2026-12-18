@@ -58,13 +58,14 @@ jobs:
         run: |
           git config --global user.email ${{ secrets.email }}
           git config --global user.name "codetiger666"
-          git config pull.rebase true
           
       - name: git push
         run: |
           rm -rf raw-rule
           rm -rf mihomo
-          git add .
+          git branch -D mrs || true
+          git checkout --orphan mrs
+          git rm -rf . --quiet
+          git add rules/mrs
           git commit -m "chore: gen mrs file"
-          git pull && git push
-          
+          git push --force origin mrs
