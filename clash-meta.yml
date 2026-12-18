@@ -378,6 +378,13 @@ rule-providers:
     path: ./ruleset/codetiger-dns.yaml
     interval: 86400
 
+  codetiger-reject:
+    type: http
+    behavior: classical
+    url: "https://proxy.111179.xyz/https://raw.githubusercontent.com/codetiger666/ClashRules/main/rules/REJECT/reject.yaml"
+    path: ./ruleset/codetiger-reject.yaml
+    interval: 86400
+
 # 分流规则
 rules:
   - RULE-SET,codetiger-exchanges,💰交易所
@@ -388,6 +395,7 @@ rules:
   - RULE-SET,wechat,🟢全球直连
   - RULE-SET,wechat-ip,🟢全球直连
   - RULE-SET,reject,⭕全球拦截
+  - RULE-SET,codetiger-reject,⭕全球拦截
   - RULE-SET,lancidr,🟢全球直连,no-resolve
   - RULE-SET,direct,🟢全球直连
   - GEOSITE,cn,🟢全球直连
